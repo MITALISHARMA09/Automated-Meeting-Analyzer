@@ -56,5 +56,5 @@ The **Meeting Transcript Analyzer** simplifies this process by:
 ---
 
 ## Authors :
-Mitali Sharma
-Ruchi Tandel
+- Mitali Sharma
+- Ruchi Tandel
